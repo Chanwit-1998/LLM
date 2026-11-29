@@ -1,12 +1,7 @@
 name: Deploy to Google Play Internal
 
 on:
-  push:
-    branches:
-      - main
-    # Website-only pushes go live through GitHub Pages; no app build to ship.
-    paths-ignore:
-      - 'docs/**'
+  workflow_dispatch:
 
 jobs:
 

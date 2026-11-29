@@ -394,7 +394,7 @@ private fun prettyJson(raw: String): String {
 
 @Composable
 private fun ThinkingIndicator() {
-    val transition = rememberInfiniteTransition(label = "thinking")
+    val transition = rememberInfiniteTransition(label = "กำลังคิด...")
     val dotCount by transition.animateFloat(
         initialValue = 0f,
         targetValue = 4f,

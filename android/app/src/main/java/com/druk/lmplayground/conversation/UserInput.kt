@@ -454,7 +454,7 @@ private fun UserInputText(
                 ) {
                     Icon(
                         imageVector = Icons.Filled.Add,
-                        contentDescription = "Attach",
+                        contentDescription = "แนบไฟล์",
                         modifier = if (isDisabled) Modifier.alpha(0.8f) else Modifier,
                         tint = LocalContentColor.current
                     )

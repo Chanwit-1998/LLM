@@ -1,32 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">LM Playground</string>
 
     <string name="navigation_drawer_open">Open navigation drawer</string>
-    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="navigation_drawer_close">ปิด navigation drawer</string>
     <string name="nav_header_title" translatable="false">Composer</string>
     <string name="nav_header_subtitle" translatable="false">android.studio@android.com</string>
     <string name="nav_header_desc">Navigation header</string>
-    <string name="action_settings">Settings</string>
+    <string name="action_settings">การตั้งค่า</string>
 
     <string name="menu_home">Home</string>
-    <string name="menu_gallery">Gallery</string>
+    <string name="menu_gallery">แกลเลอรี</string>
     <string name="menu_slideshow">Slideshow</string>
-    <string name="conversations">Conversations</string>
+    <string name="conversations">ประวัติการสนทนา</string>
     <string name="profile">Profile</string>
     <string name="jumpBottom">Jump to bottom</string>
-    <string name="send">Send</string>
+    <string name="send">ส่ง</string>
     <string name="author_me">me</string>
     <string name="members">%d members</string>
-    <string name="textfield_hint">Message</string>
+    <string name="textfield_hint">ข้อความ...</string>
     <string name="take_photo">Take photo</string>
     <string name="choose_from_library">Choose from library</string>
-    <string name="camera_unavailable">No camera available</string>
+    <string name="camera_unavailable">ไม่ camera available</string>
     <string name="swipe_to_cancel_recording">&#x25C0; Swipe to cancel</string>
     <string name="emojis_label">Emojis</string>
     <string name="stickers_label">Stickers</string>
 
-    <string name="message">Message</string>
-    <string name="edit_profile">Edit Profile</string>
+    <string name="message">ข้อความ...</string>
+    <string name="edit_profile">แก้ไข Profile</string>
     <string name="profile_error">There was an error loading the profile</string>
     <string name="bio">Bio</string>
     <string name="display_name">Display name</string>
@@ -40,7 +41,7 @@
 
     <string name="emoji_selector_desc">Emoji selector</string>
     <string name="emoji_selector_bt_desc">Show Emoji selector</string>
-    <string name="dm_desc">Direct Message</string>
+    <string name="dm_desc">Direct ข้อความ</string>
     <string name="attach_photo_desc">Attach Photo</string>
     <string name="map_selector_desc">Location selector</string>
     <string name="videochat_desc">Start videochat</string>
@@ -48,54 +49,54 @@
     <string name="not_available">Functionality currently not available</string>
     <string name="not_available_subtitle">Grab a beverage and check back later!</string>
     <string name="attached_image">Attached image</string>
-    <string name="search">Search</string>
+    <string name="search">ค้นหา</string>
     <string name="info">Information</string>
     <string name="more_options">More options</string>
     <string name="touch_and_hold_to_record">Touch and hold to record</string>
-    <string name="record_message">Record voice message</string>
-    <string name="stop">Stop</string>
+    <string name="record_message">Record voice ข้อความ</string>
+    <string name="stop">หยุด</string>
 
-    <string name="share">Share</string>
-    <string name="copy">Copy</string>
+    <string name="share">แชร์</string>
+    <string name="copy">คัดลอก</string>
     <string name="upvote">Upvote</string>
     <string name="downvote">Downvote</string>
     <string name="rating_question">Why did you choose this rating?</string>
     <string name="offensive_unsafe">Offensive/Unsafe</string>
     <string name="not_correct">Not correct</string>
     <string name="didnt_follow_instructions">Didn\'t follow instructions</string>
-    <string name="wrong_language">Wrong language</string>
+    <string name="wrong_language">Wrong ภาษา</string>
     <string name="other">Other</string>
 
     <!-- Settings -->
-    <string name="settings">Settings</string>
+    <string name="settings">การตั้งค่า</string>
     <string name="back">Back</string>
     <string name="version">Version %s</string>
     <string name="models_subtitle">Download and manage models</string>
     <string name="privacy_policy">Privacy Policy</string>
     <string name="privacy_policy_effective_date">Effective Date: June 2, 2026</string>
-    <string name="privacy_policy_intro">Welcome to LM Playground! I am committed to maintaining the trust and confidence of everyone who uses my app. This Privacy Policy explains what the app does and does not collect, how your conversations stay on your device, and the few cases — such as the optional web tools — where information leaves your device, so you always know what to expect.</string>
+    <string name="privacy_policy_intro">Welcome to LLM! I am committed to maintaining the trust and confidence of everyone who uses my app. This Privacy Policy explains what the app does and does not collect, how your conversations stay on your device, and the few cases — such as the optional web tools — where information leaves your device, so you always know what to expect.</string>
     <string name="privacy_policy_s1_title">1. No Personal Information Collection</string>
-    <string name="privacy_policy_s1_body">I, Andriy Druk, the developer of LM Playground, do not collect, store, use, or share any personal information from the users of my app. There are no accounts, no advertising, and no usage analytics or tracking. The app is designed with your privacy as a priority, so you can use it without compromising your personal data.</string>
+    <string name="privacy_policy_s1_body">I, Andriy Druk, the developer of LLM, do not collect, store, use, or share any personal information from the users of my app. There are no accounts, no advertising, and no usage analytics or tracking. The app is designed with your privacy as a priority, so you can use it without compromising your personal data.</string>
     <string name="privacy_policy_s2_title">2. On-Device Processing</string>
     <string name="privacy_policy_s2_body">Your conversations, system prompts, and the model\'s responses are processed locally on your device by the on-device model. This content is never sent to me or to any server for inference. It stays on your device unless you choose to use a feature that reaches the internet, as described below.</string>
     <string name="privacy_policy_s3_title">3. Internet Access</string>
-    <string name="privacy_policy_s3_body">LM Playground requests Internet permission for two purposes: to download the model files you choose, and — only if you turn them on — to power the optional web tools. The app contains no advertising, telemetry, or usage analytics, and it does not report your activity back to me.</string>
+    <string name="privacy_policy_s3_body">LLM requests Internet permission for two purposes: to download the model files you choose, and — only if you turn them on — to power the optional web tools. The app contains no advertising, telemetry, or usage analytics, and it does not report your activity back to me.</string>
     <string name="privacy_policy_s4_title">4. Tools and Web Access</string>
     <string name="privacy_policy_s4_body">Capable models can use optional tools, which are turned off by default. When you enable the web tools, some information leaves your device: the Web search tool sends the model\'s search query to DuckDuckGo, and the Fetch web page tool downloads the pages the model decides to open from those websites. Those requests are handled by the third-party sites under their own privacy policies — I neither receive nor store them. The Run JavaScript tool runs entirely on your device in a sandbox with no internet access. To keep everything offline, simply leave the tools off.</string>
     <string name="privacy_policy_s5_title">5. Privacy Policy Updates</string>
-    <string name="privacy_policy_s5_body">As the developer of LM Playground, I reserve the right to update this Privacy Policy at any time. Any changes will be effective immediately upon posting the updated policy. Users are encouraged to review this page periodically and stay informed about how their privacy is protected.</string>
+    <string name="privacy_policy_s5_body">As the developer of LLM, I reserve the right to update this Privacy Policy at any time. Any changes will be effective immediately upon posting the updated policy. Users are encouraged to review this page periodically and stay informed about how their privacy is protected.</string>
     <string name="privacy_policy_s6_title">6. Acceptance of This Policy</string>
-    <string name="privacy_policy_s6_body">By using LM Playground, you acknowledge and agree to this Privacy Policy. If you do not agree with the policy, please refrain from using the app. Your continued use of the app following the posting of any updates or changes to this policy will be deemed your acceptance of those changes.</string>
+    <string name="privacy_policy_s6_body">By using LLM, you acknowledge and agree to this Privacy Policy. If you do not agree with the policy, please refrain from using the app. Your continued use of the app following the posting of any updates or changes to this policy will be deemed your acceptance of those changes.</string>
     <string name="privacy_policy_s7_title">7. Contact Me</string>
     <string name="privacy_policy_s7_body">If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me.</string>
     <string name="privacy_policy_contact_email" translatable="false">me@andriydruk.com</string>
-    <string name="send_feedback">Send Feedback</string>
+    <string name="send_feedback">ส่ง Feedback</string>
     <string name="faq">FAQ</string>
     <string name="faq_subtitle">Frequently asked questions</string>
 
     <!-- FAQ -->
-    <string name="faq_q1">What is LM Playground?</string>
-    <string name="faq_a1">LM Playground lets you run large language models directly on your Android device. All processing happens locally \u2013 no cloud servers needed.</string>
+    <string name="faq_q1">What is LLM?</string>
+    <string name="faq_a1">LLM lets you run large language models directly on your Android device. All processing happens locally \u2013 no cloud servers needed.</string>
     <string name="faq_q2">What models are supported?</string>
     <string name="faq_a2">The app supports models in GGUF format with Q4_K_M quantization, including Qwen 3, Gemma 3, Llama 3.2, Phi\u20114 mini, and DeepSeek R1 Distill in various sizes.</string>
     <string name="faq_q3">How much storage space do I need?</string>
@@ -126,47 +127,47 @@
     <string name="faq_a15">No. Tap the microphone in the chat input and speak \u2014 a speech-recognition model turns your words into text on your phone as you talk, in 35 languages. The audio is never saved or sent anywhere, so dictation works fully offline. The model (718 MB) downloads once, the first time you use the microphone.</string>
 
     <!-- Models Screen -->
-    <string name="models">Models</string>
+    <string name="models">โมเดล</string>
     <string name="change_folder">Change Folder</string>
-    <string name="delete_model">Delete</string>
-    <string name="download_model">Download</string>
+    <string name="delete_model">ลบ</string>
+    <string name="download_model">ดาวน์โหลด</string>
     <string name="storage_used_models">Models: %s</string>
     <string name="storage_available">%s available</string>
     <string name="downloads_folder">Downloads folder</string>
     <string name="custom_folder">Custom folder</string>
     <string name="delete_model_confirm">Delete %s?</string>
     <string name="delete_model_message">This will permanently remove the model file.</string>
-    <string name="downloaded_models">Downloaded</string>
-    <string name="available_models">Available to Download</string>
-    <string name="supports_your_language">Supports your language</string>
-    <string name="other_models">Other models</string>
-    <string name="language">Language</string>
-    <string name="language_system_default">System default</string>
+    <string name="downloaded_models">ดาวน์โหลดแล้ว</string>
+    <string name="available_models">Available to ดาวน์โหลด</string>
+    <string name="supports_your_language">Supports your ภาษา</string>
+    <string name="other_models">Other โมเดล</string>
+    <string name="language">ภาษา</string>
+    <string name="language_system_default">ค่าเริ่มต้นระบบ</string>
     <string name="no_downloaded_models">No models downloaded yet</string>
-    <string name="browse_more_models">Browse Models</string>
-    <string name="cancel">Cancel</string>
+    <string name="browse_more_models">Browse โมเดล</string>
+    <string name="cancel">ยกเลิก</string>
     <string name="low_ram_warning_title">Model could be unstable</string>
     <string name="low_ram_warning_message">Model needs ~%1$s RAM but this device only has %2$s total. It may run out of memory and crash. If that happens, turn off Enable repack in Settings → Advanced to load it in a low-memory mode.</string>
     <string name="load_anyway">Load anyway</string>
 
     <!-- Download notifications -->
-    <string name="download_notification_channel">Model Downloads</string>
+    <string name="download_notification_channel">โมเดล Downloads</string>
     <string name="download_notification_channel_description">Shows progress for model file downloads</string>
-    <string name="download_complete">Download complete</string>
+    <string name="download_complete">ดาวน์โหลด complete</string>
     <string name="moving_to_storage">Moving to storage\u2026</string>
     <string name="starting_download">Starting download\u2026</string>
-    <string name="download_failed">Download failed</string>
-    <string name="download_cancelled">Download cancelled</string>
+    <string name="download_failed">ดาวน์โหลด failed</string>
+    <string name="download_cancelled">ดาวน์โหลด cancelled</string>
     <string name="waiting_for_network">Waiting for network\u2026</string>
 
     <!-- Migration -->
     <string name="migrate_models_title">Migrate Models?</string>
     <string name="migrate_models_message">Found %1$d model(s) (%2$s) in the previous folder. Would you like to copy them to the new location?</string>
     <string name="migrate_models_from_downloads">Found %1$d model(s) (%2$s) in your Downloads folder. Would you like to move them to the selected storage location?</string>
-    <string name="models_to_migrate">Models:</string>
+    <string name="models_to_migrate">โมเดล</string>
     <string name="migrate">Migrate</string>
     <string name="skip">Skip</string>
-    <string name="migrating_models">Migrating Models</string>
+    <string name="migrating_models">Migrating โมเดล</string>
     <string name="migration_progress">Copying %1$d of %2$d</string>
 
     <!-- System prompts -->
@@ -174,26 +175,26 @@
     <string name="system_prompts_subtitle">Reusable instructions for any model</string>
     <string name="system_prompts_empty">No system prompts yet. Tap + to add one.</string>
     <string name="system_prompt_new">New system prompt</string>
-    <string name="system_prompt_edit">Edit system prompt</string>
+    <string name="system_prompt_edit">แก้ไข system prompt</string>
     <string name="system_prompt_hint">e.g. You are a concise assistant. Always answer in French.</string>
     <string name="system_prompt_current">Current system prompt</string>
     <string name="system_prompt_current_empty">No system prompt — tap to add</string>
     <string name="saved_prompts">Saved prompts</string>
     <string name="system_prompt_update">Update</string>
-    <string name="save">Save</string>
+    <string name="save">บันทึก</string>
     <string name="add">Add</string>
-    <string name="clear">Clear</string>
+    <string name="clear">ล้าง</string>
 
     <!-- General UI -->
-    <string name="select_model">Select Model</string>
-    <string name="new_conversation">New Conversation</string>
-    <string name="close">Close</string>
+    <string name="select_model">เลือกโมเดล</string>
+    <string name="new_conversation">การสนทนาใหม่</string>
+    <string name="close">ปิด</string>
     <string name="pinned_label">Pinned</string>
     <string name="unpin">Unpin</string>
     <string name="pin">Pin</string>
-    <string name="rename">Rename</string>
-    <string name="delete">Delete</string>
-    <string name="rename_conversation">Rename Conversation</string>
+    <string name="rename">เปลี่ยนชื่อ</string>
+    <string name="delete">ลบ</string>
+    <string name="rename_conversation">เปลี่ยนชื่อ Conversation</string>
     <string name="previously_used_model">Previously used: %s</string>
 
     <!-- Storage -->
@@ -210,12 +211,12 @@
     <string name="generation_parameters">Generation Parameters</string>
     <string name="tab_params">Params</string>
     <string name="tab_prompt">Prompt</string>
-    <string name="reset">Reset</string>
-    <string name="context_size">Context Size</string>
-    <string name="will_reset_conversation">Will reset conversation</string>
-    <string name="thinking_budget">Thinking Budget</string>
+    <string name="reset">รีเซ็ต</string>
+    <string name="context_size">ขนาดบริบท (Context)</string>
+    <string name="will_reset_conversation">Will รีเซ็ต conversation</string>
+    <string name="thinking_budget">กำลังคิด Budget</string>
     <string name="tokens_value">%d tokens</string>
-    <string name="temperature">Temperature</string>
+    <string name="temperature">อุณหภูมิ (Temperature)</string>
     <string name="top_p" translatable="false">Top-P</string>
     <string name="top_k" translatable="false">Top-K</string>
     <string name="min_p" translatable="false">Min-P</string>
@@ -226,40 +227,40 @@
     <string name="seed">Seed</string>
     <string name="random">Random</string>
     <string name="disabled_label">disabled</string>
-    <string name="unload_model">Unload Model</string>
+    <string name="unload_model">Unload โมเดล</string>
 
     <!-- Thinking -->
-    <string name="thinking">Thinking</string>
-    <string name="collapse_thinking">Collapse thinking</string>
-    <string name="expand_thinking">Expand thinking</string>
+    <string name="thinking">กำลังคิด...</string>
+    <string name="collapse_thinking">Collapse กำลังคิด</string>
+    <string name="expand_thinking">Expand กำลังคิด</string>
     <string name="thoughts">Thoughts</string>
 
     <!-- Functionality -->
     <string name="functionality_not_available">Functionality not available \uD83D\uDE48</string>
 
     <!-- Screenshot titles -->
-    <string name="screenshot_hero_title_prefix">Run models on</string>
+    <string name="screenshot_hero_title_prefix">Run โมเดล on</string>
     <string name="screenshot_hero_title_emphasis">your</string>
     <string name="screenshot_hero_title_suffix">phone</string>
     <!-- Hero title suffix variant for tablet marketing screenshots -->
     <string name="screenshot_hero_title_suffix_tablet">tablet</string>
     <string name="screenshot_hero_subtitle">Private. Local. Offline.</string>
     <string name="screenshot_hero_providers_label">25+ models from:</string>
-    <string name="screenshot_choose_model">Choose model</string>
+    <string name="screenshot_choose_model">Choose โมเดล</string>
     <string name="screenshot_choose_model_sub">from leading AI providers</string>
-    <string name="screenshot_chat">Chat privately</string>
+    <string name="screenshot_chat">แชต privately</string>
     <string name="screenshot_chat_sub">on your device</string>
-    <string name="screenshot_documents">Chat with documents</string>
+    <string name="screenshot_documents">แชต with documents</string>
     <string name="screenshot_documents_sub">answers straight from your files</string>
-    <string name="screenshot_vision">Chat about images</string>
+    <string name="screenshot_vision">แชต เกี่ยวกับ images</string>
     <string name="screenshot_vision_sub">your model can see them too</string>
     <string name="screenshot_fine_tune">Fine-tune</string>
     <string name="screenshot_fine_tune_sub">generation parameters</string>
-    <string name="screenshot_download_models">Download any model</string>
+    <string name="screenshot_download_models">ดาวน์โหลด any โมเดล</string>
     <string name="screenshot_download_models_sub">to any folder you choose</string>
     <string name="screenshot_prompts">Reusable prompts</string>
     <string name="screenshot_prompts_sub">set the tone once, use anywhere</string>
-    <string name="screenshot_tools">Give models tools</string>
+    <string name="screenshot_tools">Give โมเดล tools</string>
     <string name="screenshot_tools_sub">web search, fetch &amp; JavaScript</string>
     <string name="screenshot_notification">Runs in the background</string>
     <string name="screenshot_notification_sub">get a ping when it\'s done</string>
@@ -279,14 +280,14 @@
     <string name="screenshot_chat_response">Machine learning is a branch of artificial intelligence where computers **learn from data** instead of being explicitly programmed.\n\nKey concepts:\n\n\u2022 **Training**: feeding data to algorithms\n\u2022 **Models**: learned patterns from data\n\u2022 **Inference**: making predictions on new data</string>
 
     <!-- Model categories -->
-    <string name="model_category_lightweight">Lightweight chat model</string>
-    <string name="model_category_general">General-purpose chat model</string>
-    <string name="model_category_efficient">Efficient on-device model</string>
-    <string name="model_category_reasoning">Hybrid reasoning model</string>
-    <string name="model_category_ultra_lightweight">Ultra-lightweight chat model</string>
-    <string name="model_category_compact_reasoning">Compact reasoning model</string>
-    <string name="model_category_thinking">Thinking model</string>
-    <string name="model_category_enterprise">Enterprise chat model</string>
+    <string name="model_category_lightweight">Lightweight แชต โมเดล</string>
+    <string name="model_category_general">General-purpose แชต โมเดล</string>
+    <string name="model_category_efficient">Efficient on-device โมเดล</string>
+    <string name="model_category_reasoning">Hybrid reasoning โมเดล</string>
+    <string name="model_category_ultra_lightweight">Ultra-lightweight แชต โมเดล</string>
+    <string name="model_category_compact_reasoning">Compact reasoning โมเดล</string>
+    <string name="model_category_thinking">กำลังคิด โมเดล</string>
+    <string name="model_category_enterprise">Enterprise แชต โมเดล</string>
 
     <!-- What\'s New -->
     <string name="whats_new">What\'s New</string>
@@ -327,10 +328,10 @@
     <string name="tools_unsupported">This model doesn\'t support tools</string>
     <!-- Tool-call detail in the chat bubble -->
     <string name="tool_call_input">Input</string>
-    <string name="tool_call_output">Output</string>
+    <string name="tool_call_output">ผลลัพธ์</string>
     <!-- Model capability badges (content descriptions) -->
     <string name="cd_supports_tools">Supports tools</string>
-    <string name="cd_supports_thinking">Supports thinking</string>
+    <string name="cd_supports_thinking">Supports กำลังคิด</string>
     <string name="cd_supports_vision">Supports image input</string>
     <!-- Vision (image input) download flow -->
     <string name="download_with_vision_title">Download image support?</string>
@@ -338,7 +339,7 @@
     <string name="download_with_images">With images</string>
     <string name="download_text_only">Text only</string>
     <string name="image_module_description">Image module — adds image input</string>
-    <string name="cd_download_image_module">Download image support</string>
+    <string name="cd_download_image_module">ดาวน์โหลด image support</string>
     <!-- One-time chat nudge offering to download a vision model\'s image module -->
     <string name="vision_module_available">Add image support · Download</string>
     <string name="vision_module_downloading">Downloading image support — ready next time you load this model</string>
@@ -346,7 +347,7 @@
     <string name="tool_run_javascript_title">Run JavaScript</string>
     <string name="tool_run_javascript_desc">Runs JavaScript in a secure sandbox for math, dates, and text processing. No internet or file access.</string>
     <string name="tool_run_javascript_example">\"What is (2 + 3) × 4, and what weekday is Jan 1 2027?\"</string>
-    <string name="tool_web_search_title">Web search</string>
+    <string name="tool_web_search_title">Web ค้นหา</string>
     <string name="tool_web_search_desc">Searches the web and returns result titles, links, and snippets so the model can find current information.</string>
     <string name="tool_web_search_example">\"Find recent reviews of the latest Pixel phone.\"</string>
     <string name="tool_web_fetch_title">Fetch web page</string>
@@ -357,12 +358,12 @@
          model is loaded so the OS does not evict the :llama process). -->
     <string name="inference_notification_channel_name">Inference engine</string>
     <string name="inference_notification_channel_description">Keeps the AI model loaded and ready to respond.</string>
-    <string name="inference_notification_title">LM Playground</string>
+    <string name="inference_notification_title">LLM</string>
     <string name="inference_notification_text">Model loaded — ready to chat.</string>
     <!-- Title shown on the FGS notification while a model is loaded. The
          description below is built from the user-facing model name and
          the formatted RAM footprint, e.g. "Gemma 4 E2B - 3.41 GB". -->
-    <string name="inference_notification_loaded_title">Model is loaded</string>
+    <string name="inference_notification_loaded_title">โมเดล is loaded</string>
     <!-- Foreground-notification titles that silently track what the model
          is doing. The description line ("<name> - <size>") stays put while
          the title flips loaded -> generating -> ready as work progresses. -->
@@ -375,7 +376,7 @@
         <item quantity="one">%d token</item>
         <item quantity="other">%d tokens</item>
     </plurals>
-    <string name="response_copied">Copied to clipboard</string>
+    <string name="response_copied">คัดลอกไปยังคลิปบอร์ดแล้ว</string>
     <string name="inference_engine_crashed">Whoops — something went wrong.\nPlease reload the model.</string>
     <string name="message_too_large">Message is %1$d KB, exceeds the %2$d KB limit. Try sending a shorter message.</string>
     <string name="replay_history_too_large">Conversation history is too large to reload into this model. Start a new chat to continue.</string>
@@ -385,7 +386,7 @@
     <string name="model_load_failed_status">Couldn\'t load model</string>
     <string name="model_load_failed_title">Couldn\'t load model</string>
     <string name="model_load_failed_message">Couldn\'t load %1$s. The file may be corrupt, or it uses an architecture this version of the app doesn\'t support yet. Try a different model, or update the app.</string>
-    <string name="model_load_failed_dismiss">OK</string>
+    <string name="model_load_failed_dismiss">ตกลง</string>
 
     <!-- Document (RAG) attachments -->
     <string name="attach_document">Attach document</string>
@@ -393,7 +394,7 @@
     <string name="remove_document">Remove document</string>
     <string name="remove_document_title">Remove document?</string>
     <string name="remove_document_message">“%1$s” and its indexed content will be removed from this chat.</string>
-    <string name="remove">Remove</string>
+    <string name="remove">นำออก</string>
     <string name="document_open_failed">Couldn\'t open this document.</string>
     <string name="document_source_unavailable">The original file is no longer available.</string>
     <string name="document_unsupported_format">This file format isn\'t supported. Try PDF, TXT, Markdown, HTML, EPUB or DOCX.</string>
@@ -409,7 +410,7 @@
 
     <!-- Voice dictation -->
     <string name="dictation_start">Start dictation</string>
-    <string name="dictation_stop">Stop dictation</string>
+    <string name="dictation_stop">หยุด dictation</string>
     <string name="dictation_permission_denied">Allow microphone access to dictate.</string>
     <string name="dictation_record_failed">Couldn\'t start recording.</string>
     <string name="dictation_failed">Couldn\'t transcribe the recording.</string>
@@ -425,8 +426,8 @@
     <string name="debug_crash_engine_not_connected" translatable="false">Inference engine isn\'t connected.</string>
     <string name="debug_crash_engine_done" translatable="false">Crash injected — check the chat for the recovery message.</string>
 
-    <string name="edit_message">Edit</string>
-    <string name="regenerate">Regenerate</string>
+    <string name="edit_message">แก้ไข</string>
+    <string name="regenerate">สร้างคำตอบใหม่</string>
     <string name="branch_from_here">Branch in new chat</string>
     <string name="branch_title">%1$s (branch)</string>
     <string name="branch_title_numbered">%1$s (branch %2$d)</string>
